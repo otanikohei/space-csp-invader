@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>テスト</title>
+</head>
+<body>
+    <h1>テスト画面</h1>
+    <canvas id="gameCanvas" width="800" height="600" style="border: 2px solid red; background: black;"></canvas>
+    
+    <script>
+        console.log('スクリプト開始');
+        
+        const canvas = document.getElementById('gameCanvas');
+        const ctx = canvas.getContext('2d');
+        
+        console.log('Canvas:', canvas);
+        console.log('Context:', ctx);
+        
+        // 白い四角を描画してテスト
+        ctx.fillStyle = 'white';
+        ctx.fillRect(100, 100, 50, 50);
+        
+        console.log('描画完了');
+    </script>
+</body>
+</html>
